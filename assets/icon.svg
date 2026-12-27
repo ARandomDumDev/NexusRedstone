@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#141826"/>
+  <!-- wireless waves -->
+  <g fill="none" stroke="#7c6cf2" stroke-width="24" stroke-linecap="round">
+    <path d="M196 132Q256 84 316 132"/><path d="M148 90Q256 4 364 90"/>
+  </g>
+  <!-- circuit: three linked nodes -->
+  <path d="M96 392H176V312H256M416 392H336V312H256V216" fill="none" stroke="#ff453a" stroke-width="30" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M208 160H304V256H208Z" fill="#ff453a"/><path d="M232 184H280V232H232Z" fill="#fff"/>
+  <path d="M64 360H128V424H64Z" fill="#3ddc97"/><path d="M384 360H448V424H384Z" fill="#3ddc97"/>
+  <circle cx="256" cy="312" r="34" fill="#fff"/>
+</svg>

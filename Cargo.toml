@@ -1,0 +1,44 @@
+[workspace.package]
+version = "0.3.2"
+edition = "2024"
+authors = ["NexusStudios"]
+
+[workspace]
+resolver = "3"
+members = ["core", "sdk"]
+
+[workspace.dependencies]
+nexusbridge-core = { path = "core" }
+nexusbridge-sdk = { path = "sdk" }
+pumpkin-plugin-api = "0.3.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+postcard = { version = "1", default-features = false, features = ["alloc"] }
+toml = "0.9"
+tracing = "0.1"
+sha1 = "0.10"
+crc32fast = "1"
+wasip3 = "0.12"
+futures = { version = "0.3", default-features = false, features = ["std", "async-await"] }
+
+[profile.release]
+lto = true
+strip = true
+
+[package]
+name = "nexus-redstone"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+nexusbridge-sdk.workspace = true
+pumpkin-plugin-api.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+wasip3.workspace = true
+futures.workspace = true

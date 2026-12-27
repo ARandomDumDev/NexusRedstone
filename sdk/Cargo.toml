@@ -1,0 +1,9 @@
+[package]
+name = "nexusbridge-sdk"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+nexusbridge-core.workspace = true
+pumpkin-plugin-api.workspace = true
